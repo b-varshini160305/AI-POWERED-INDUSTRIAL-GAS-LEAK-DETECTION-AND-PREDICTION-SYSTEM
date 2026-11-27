@@ -12,6 +12,9 @@ RECEIVER_EMAILS = []  # Multiple receivers
 
 # ---------------- EMAIL FUNCTION ----------------
 def send_email_alert(gas_value):
+    if not SENDER_EMAIL or not APP_PASSWORD or not RECEIVER_EMAILS:
+        print("Email alerts are disabled.")
+        return
     try:
         message = MIMEText(
             f"🚨 ALERT!\n\nIndustrial Gas Leak Detected.\nGas Value: {gas_value}"
