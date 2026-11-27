@@ -6,9 +6,9 @@ from email.mime.text import MIMEText
 app = Flask(__name__)
 
 # ---------------- EMAIL CONFIG ----------------
-SENDER_EMAIL = "sangamithrap4@gmail.com"
-APP_PASSWORD = "rfkwynlijshqgaex"  # 🔴 Gmail App Password
-RECEIVER_EMAILS = ["sangamithrap4@gmail.com", "friend1@gmail.com"]  # Multiple receivers
+SENDER_EMAIL = ""
+APP_PASSWORD = ""  # 🔴 Gmail App Password
+RECEIVER_EMAILS = []  # Multiple receivers
 
 # ---------------- EMAIL FUNCTION ----------------
 def send_email_alert(gas_value):
